@@ -99,6 +99,18 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-11-30-2">
+    <h2>Server: spell waits carry over a relog</h2>
+    <p class="meta">2026-11-30 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/430">#430</a></p>
+    <h3 class="sec">For players: spell waits (PR #430)</h3>
+    <ul>
+      <li>A spell's wait is now saved with your character. Logging out and back in no longer makes a spell castable early: the wait carries on from where it stood, and a cast in that time gets the same "isn't ready yet" line as before. As in the server we port from, a wait runs down only while you are logged in, so time spent logged off takes nothing off it.</li>
+      <li>Buffs and other running effects are unchanged: they still keep running while you are logged off.</li>
+      <li>Propose: its 20-minute wait now counts 20 minutes of play, and a death followed by a relog no longer ends it early.</li>
+      <li>Subpath members: the long waits are where you will notice this. The Ranger's Scouting trip (25,000 seconds) and Carve arrow (10,000 seconds) now need that much time logged in, and the Druid's Control flames and Nature's bloom keep their drop windows running across a relog.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-11-30-1">
     <h2>Server: mythic bosses shake curses off completely</h2>
     <p class="meta">2026-11-30 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/429">#429</a></p>
