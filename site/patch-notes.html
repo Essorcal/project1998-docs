@@ -99,6 +99,18 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-18-1">
+    <h2>Server: open doors stay open</h2>
+    <p class="meta">2026-12-18 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/433">#433</a></p>
+    <h3 class="sec">For players: a door you open is saved (PR #433)</h3>
+    <ul>
+      <li>A door you open with 'o' now stays open across server restarts, until someone shuts it. Before, every door went back to the way the map ships it at each restart.</li>
+      <li>Doors that start open still come back open at each restart, even if someone shut them.</li>
+      <li>The City Limits gate is no longer locked: 'o' opens it from any of its leaves, like any other gate, and once opened it stays open. Before, its left leaf said "The door is locked." while the other leaves opened it. The way on from City Limits is still the Woodland Guard.</li>
+      <li>Saving doors differs on purpose from the server we port from, which forgets every door at a restart. The unlocked gate matches it.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-01-1">
     <h2>Server: Geomancer's Reveal fate</h2>
     <p class="meta">2026-12-01 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/431">#431</a></p>
