@@ -99,6 +99,23 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-18-2">
+    <h2>Server: waking a sleeping creature, and curses you can see</h2>
+    <p class="meta">2026-12-18 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/450">#450</a>, <a href="https://github.com/project1998/Project1998/pull/451">#451</a></p>
+    <h3 class="sec">For players: a hit that wakes a creature ends only its sleep (PR #450)</h3>
+    <ul>
+      <li>A mythic boss that is asleep when a hit sends it into its Last Stand now stays held for the Last Stand's 8 seconds while it heals, like a boss that was awake. Before, the hit that woke it also freed it, and it walked and fought through the heal.</li>
+      <li>A hit that wakes a sleeping creature no longer ends its other holds. If the creature is also paralysed, slowed, held by a barrier, caught in a snare or flash trap, or stopped by the viper stick, that hold runs to its own end. Before, the waking hit ended all of them. This matches the server we port from, where the hit ends only the sleep.</li>
+      <li>A creature that is only asleep wakes exactly as before.</li>
+    </ul>
+    <h3 class="sec">For players: a curse keeps showing on a cursed creature (PR #451)</h3>
+    <ul>
+      <li>A creature under Pestilence, Hindrance, Ju Jak Curse, Vex, Death's Face, Unnatural Selection, Flaw, Scourge, Damage Will, Drop Guard or Unalign Armor, or under a weapon's Curse, Chill, Corrupt, Taint or Forsake, now shows the curse's graphic again every second and a half for as long as the curse lasts, as on the server we port from. Before, it showed once, at the cast.</li>
+      <li>A creature shows one repeating graphic at a time. If it is cursed and also asleep or poisoned, the one put on last is the one you see, and when that one ends the other does not come back. The curse, the sleep and the poison all keep working either way.</li>
+      <li>A hit that wakes a sleeping creature leaves a curse's or a venom's graphic running; it stops only the sleep's.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-18-1">
     <h2>Server: open doors stay open</h2>
     <p class="meta">2026-12-18 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/433">#433</a></p>
