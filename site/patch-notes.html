@@ -99,6 +99,41 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-24-1">
+    <h2>Server: Dispell, trades, shared tiles and poison</h2>
+    <p class="meta">2026-12-24 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/452">#452</a>, <a href="https://github.com/project1998/Project1998/pull/453">#453</a>, <a href="https://github.com/project1998/Project1998/pull/455">#455</a>, <a href="https://github.com/project1998/Project1998/pull/457">#457</a>, <a href="https://github.com/project1998/Project1998/pull/458">#458</a>, <a href="https://github.com/project1998/Project1998/pull/460">#460</a></p>
+    <h3 class="sec">For players: what a Dispell ends (PR #453)</h3>
+    <ul>
+      <li>A Dispell, Remove Magic, Return Natural or Restore Balance that works, and Reveal fate's dispel, now also end Harden body and its three reskins, Invincibility, Tree bark, the Scroll of Immortality's ward, Sanctuary, and the black and purple potions. Before, these kept running.</li>
+      <li>They no longer end Chung Ryong's rage or Baekho's cunning, as on the server we port from.</li>
+      <li>They no longer end the other furies that climb in tiers either: Crossing swords, Sonhi rage, Spirit of war and Skill up. This is our own rule; the server we port from ends them. A fury that has a vita price still charges it when it runs out.</li>
+      <li>Furies with a single tier, stances, stealth, curses and other buffs end as before.</li>
+    </ul>
+    <h3 class="sec">For players: a trade needs you both in view (PR #455)</h3>
+    <ul>
+      <li>An exchange is cancelled for both, with "Exchange cancelled.", as soon as one of you walks out of the other's view. Nothing changes hands. Before, you could walk to opposite corners of the map and still finish it.</li>
+      <li>An exchange starts only if you can see each other: in open ground, up to 8 tiles apart across, or 7 up or down. It ends at 10 across, or 9 up or down. On small maps the reach is longer.</li>
+    </ul>
+    <h3 class="sec">For players: no experience on a shared tile (PR #458)</h3>
+    <ul>
+      <li>If you stand on the same tile as another living player, you get no experience from a kill or from Reveal fate, and you read "You cannot gain exp while on top of other players!". The kill still counts for your quests. This matches the server we port from, except that a ghost on your tile does not count here.</li>
+      <li>Quest and NPC rewards always pay, wherever you stand.</li>
+    </ul>
+    <h3 class="sec">For players: poison keeps its rhythm (PR #460)</h3>
+    <ul>
+      <li>Poisons with a steady beat now tick every second and a half on average, as they were meant to. Each tick hurts the same and the poison lasts as long as before, but more ticks fit in: about 10% more damage in total. Toxic spray on a player ticks every second, about 30% more in total. Poison still never takes your last point of vita.</li>
+      <li>The repeating graphics of a venom, a curse or a sleep on a creature now come every second and a half too.</li>
+    </ul>
+    <h3 class="sec">For players: No comes first (PR #457)</h3>
+    <ul>
+      <li>Four questions that another player can open on you now list No first: Engrave's offer, a gambling offer, a marriage proposal and a mentorship offer. A press of 1 meant for another box no longer accepts one by accident. The wedding itself still lists "I do." first.</li>
+    </ul>
+    <h3 class="sec">For players: Poets keep Lay hands (PR #452)</h3>
+    <ul>
+      <li>A Poet, or a member of a Poet subpath, who devotes or renounces at or above Fortify's level now keeps Lay hands beside Fortify. Before, Lay hands was lost.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-18-2">
     <h2>Server: waking a sleeping creature, and curses you can see</h2>
     <p class="meta">2026-12-18 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/450">#450</a>, <a href="https://github.com/project1998/Project1998/pull/451">#451</a></p>
