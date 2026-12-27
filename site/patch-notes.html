@@ -99,6 +99,28 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-27-1">
+    <h2>Server: longer poisons, fury prices and the Tiger Essence briefing</h2>
+    <p class="meta">2026-12-27 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/461">#461</a>, <a href="https://github.com/project1998/Project1998/pull/466">#466</a>, <a href="https://github.com/project1998/Project1998/pull/467">#467</a></p>
+    <h3 class="sec">For players: poisons last longer on creatures (PR #466)</h3>
+    <ul>
+      <li>Venom, Spirit's Leech, Snake Bite, Corruption, the poison dart trap, a weapon's Venom and a weapon's Burn now last about half as long again on creatures, as on the server we port from. Each tick hurts the same, so the total is a little over 50% more. A weapon's Burn goes from 49,000 to 74,000 in all. Poison still never takes the last point of vita.</li>
+      <li>A creature hit by a poison dart trap now flashes with each tick until the poison ends. A creature shows one repeating graphic at a time, so the flash takes the place of a curse's, a sleep's or a venom's. The curse or the sleep itself is not changed.</li>
+      <li>Poison on players is unchanged.</li>
+    </ul>
+    <h3 class="sec">For players: a fury charges only its own price (PR #467)</h3>
+    <ul>
+      <li>If Baekho's cunning takes over from a fury that climbs in tiers, that fury ends at the cast and pays its own price there, once. Skill up has no price, so it costs nothing. Before, Chung Ryong's rage's price was charged when Cunning ended, whichever fury had been running.</li>
+      <li>The same goes for a climbing fury that has just run out when you cast a single-tier fury right after it.</li>
+      <li>Chung Ryong's rage cast over such a Cunning starts at its first tier.</li>
+    </ul>
+    <h3 class="sec">For players: the Tiger Essence briefing is no longer lost (PR #461)</h3>
+    <ul>
+      <li>A Warrior who reaches level 6 now gets the Tiger Essence briefing after any box that is already open, such as Reveal fate's outcome or a quest's last page. Before, one of the two could be lost for good.</li>
+      <li>If the briefing is closed early or cut off, the tutor gives all of it on the next visit.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-24-1">
     <h2>Server: Dispell, trades, shared tiles and poison</h2>
     <p class="meta">2026-12-24 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/452">#452</a>, <a href="https://github.com/project1998/Project1998/pull/453">#453</a>, <a href="https://github.com/project1998/Project1998/pull/455">#455</a>, <a href="https://github.com/project1998/Project1998/pull/457">#457</a>, <a href="https://github.com/project1998/Project1998/pull/458">#458</a>, <a href="https://github.com/project1998/Project1998/pull/460">#460</a></p>
