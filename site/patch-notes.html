@@ -99,6 +99,27 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-28-1">
+    <h2>Server: safer trades and saves</h2>
+    <p class="meta">2026-12-28 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/465">#465</a>, <a href="https://github.com/project1998/Project1998/pull/468">#468</a>, <a href="https://github.com/project1998/Project1998/pull/469">#469</a>, <a href="https://github.com/project1998/Project1998/pull/470">#470</a></p>
+    <h3 class="sec">For players: a trade completes in full or not at all (PR #468)</h3>
+    <ul>
+      <li>If a player no longer has everything they offered, or the other has no room for it, the trade closes with "Exchange cancelled." and both keep what they have. Before, only part of the goods could move.</li>
+      <li>A trade completes whenever everything fits once both offers have left the bags. A full bag can swap two items for two with a bag that has one free slot. Two completely full bags still cannot swap, unless the goods top up stacks the other player already has.</li>
+      <li>If your partner changes their offer just as you confirm, the trade no longer completes on the new offer. It stays open; press Cancel and start again.</li>
+    </ul>
+    <h3 class="sec">For players: your character is safer at a restart or a crash (PRs #469, #470)</h3>
+    <ul>
+      <li>A restart now also saves players who are changing maps or logging out at that moment.</li>
+      <li>After a server crash, a spell's wait comes back at most about a minute longer than it was. Before, all the time you had stood idle could come back.</li>
+    </ul>
+    <h3 class="sec">For players: curses on creatures (PR #465)</h3>
+    <ul>
+      <li>A boss that throws off a curse is always rid of all of it. Before, in a rare case, it kept taking extra damage.</li>
+      <li>If two casters curse the same creature at the same moment, only the first curse counts, and the second caster is told so.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-27-1">
     <h2>Server: longer poisons, fury prices and the Tiger Essence briefing</h2>
     <p class="meta">2026-12-27 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/461">#461</a>, <a href="https://github.com/project1998/Project1998/pull/466">#466</a>, <a href="https://github.com/project1998/Project1998/pull/467">#467</a></p>
