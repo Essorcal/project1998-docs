@@ -99,6 +99,33 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-29-1">
+    <h2>Server: poison, Dispell and spell graphics</h2>
+    <p class="meta">2026-12-29 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/472">#472</a>, <a href="https://github.com/project1998/Project1998/pull/474">#474</a>, <a href="https://github.com/project1998/Project1998/pull/475">#475</a>, <a href="https://github.com/project1998/Project1998/pull/476">#476</a>, <a href="https://github.com/project1998/Project1998/pull/478">#478</a></p>
+    <h3 class="sec">For players: poison (PRs #472, #478)</h3>
+    <ul>
+      <li>A poison dart trap no longer replaces a poison the creature already has. The trap is used up and the running poison stays. When the trap does poison a creature, you see it.</li>
+      <li>Burn from Flamefang and Venom from the Blood weapons now flash when they land and on every tick, and make a sound when they land. Their damage is the same.</li>
+      <li>Poison never kills a creature. Before, a tick on a creature under Sleep or Doze could.</li>
+      <li>A poison tick no longer gets the extra damage of Sleep or Doze. When it wakes the creature, your next hit does normal damage.</li>
+    </ul>
+    <h3 class="sec">For players: Dispell (PR #474)</h3>
+    <ul>
+      <li>A successful Dispell now also ends a creature form such as Beast or Gangrel.</li>
+    </ul>
+    <h3 class="sec">For players: spell graphics (PRs #475, #478)</h3>
+    <ul>
+      <li>The poet's Dispell, Resurrect, Inspire and Inspiration spells, and their versions for each alignment, now show their own graphic on the target. Before, they all showed the same wrong graphic on the caster.</li>
+      <li>Some of these spells sound different, and the Resurrect spells no longer make a sound.</li>
+      <li>With Magic Effect turned off, you no longer see the Ice Beast's melt, the sparkle when your karma changes or the graphics of the white amber blessing.</li>
+      <li>The Ice Beast's melt has a different graphic.</li>
+    </ul>
+    <h3 class="sec">For players: messages (PRs #476, #478)</h3>
+    <ul>
+      <li>A curse, a poison or a Dishearten that is refused because one is already there no longer says "You already cast that spell." when somebody else cast it.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-28-2">
     <h2>Server: effects you can see</h2>
     <p class="meta">2026-12-28 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/471">#471</a></p>
