@@ -99,6 +99,50 @@
     content-only changes hot-reload with no restart.</p>
   </header>
 
+  <article id="server-2026-12-30-1">
+    <h2>Server: Rogue traps, poison, Doze and logging out</h2>
+    <p class="meta">2026-12-30 · Essorcal · Server PRs <a href="https://github.com/project1998/Project1998/pull/480">#480</a>, <a href="https://github.com/project1998/Project1998/pull/481">#481</a>, <a href="https://github.com/project1998/Project1998/pull/482">#482</a>, <a href="https://github.com/project1998/Project1998/pull/483">#483</a>, <a href="https://github.com/project1998/Project1998/pull/485">#485</a>, <a href="https://github.com/project1998/Project1998/pull/486">#486</a>, <a href="https://github.com/project1998/Project1998/pull/487">#487</a>, <a href="https://github.com/project1998/Project1998/pull/488">#488</a></p>
+    <h3 class="sec">For players: traps on PvP maps (PR #485)</h3>
+    <ul>
+      <li>A Rogue's traps now catch players on PvP maps, their owner and group included. On other maps you walk over them safely.</li>
+      <li>Dart, Repeating dart, Spear and Death traps hurt you but always leave you 1 vita.</li>
+      <li>Snare makes your armor 20 worse for 75 seconds. Flash blinds you for 10 seconds.</li>
+      <li>Sleep holds you for up to 38 seconds. The first hit wakes you and lands harder.</li>
+      <li>Poison takes 1% of your vita every 1.5 seconds, up to 1,000 at a time, for up to 224 seconds. It never kills.</li>
+      <li>After you set a Flash, Poison, Death or Sleep trap on a PvP map, you must wait 20 seconds before setting the same kind again.</li>
+    </ul>
+    <h3 class="sec">For players: traps and creatures (PRs #480, #485)</h3>
+    <ul>
+      <li>A creature in a Sleep trap now shows that it sleeps. The first hit wakes it and lands harder.</li>
+      <li>Snare no longer freezes a creature. It makes its armor 20 worse for 75 seconds.</li>
+      <li>Flash blinds a creature for 10 seconds. It stands still and forgets its target, but still hits anyone next to it.</li>
+      <li>Dart, Repeating dart, Spear and Death traps no longer kill creatures. They count armor and always leave 1 vita.</li>
+      <li>A Repeating dart trap lasts 10 seconds, and you can have only one at a time.</li>
+      <li>Bladestorm now catches players on PvP maps only. While it stands, it takes 5,000 mana a second from its owner.</li>
+    </ul>
+    <h3 class="sec">For players: poison, Sleep and Doze (PR #487)</h3>
+    <ul>
+      <li>Logging out no longer ends a poison or a Doze. The time that was left goes on when you log in again.</li>
+      <li>The last tick of a poison no longer wakes a sleeper, so your next hit still lands harder.</li>
+      <li>Bosses now sleep 3 seconds instead of 2.</li>
+    </ul>
+    <h3 class="sec">For players: other spells (PRs #482, #487)</h3>
+    <ul>
+      <li>Sanctuary, Protect Soul, Guard Life and Magic Shield can no longer be cast on someone who already has one. The refused cast costs no mana.</li>
+      <li>When Harden Armor, Valor, a Rogue's Might, Tiger's might, Sleep, Doze or their versions are refused because one is already running, the message is now the same whoever cast the first one.</li>
+      <li>Resurrect and its versions cast on a living player now cost 3,000 mana and do nothing to them. On a PvP map such a cast does nothing and costs nothing.</li>
+      <li>Creature forms such as Beast and Gangrel now end without a sound.</li>
+    </ul>
+    <h3 class="sec">For players: death piles, logging out and what others see (PRs #481, #483, #486, #488)</h3>
+    <ul>
+      <li>If you die, log out and come back within 5 minutes, your death pile is still yours.</li>
+      <li>A player who has logged out no longer leaves a figure behind.</li>
+      <li>Rarely, someone who walked through a gate left a figure behind, or could not be seen when they came back. A creature or item that was gone could also be drawn again. This is fixed.</li>
+      <li>If you die in a creature form over a copied look, the copied look no longer shows for a moment.</li>
+      <li>Everyone nearby now sees the sparkle when your karma changes, and the graphics of the blessing of the stars.</li>
+    </ul>
+  </article>
+
   <article id="server-2026-12-29-2">
     <h2>Server: Sleep, Doze and Bolster</h2>
     <p class="meta">2026-12-29 · Essorcal · Server PR <a href="https://github.com/project1998/Project1998/pull/479">#479</a></p>
